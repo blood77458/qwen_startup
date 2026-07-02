@@ -1,0 +1,7 @@
+# Model weights (download separately from Hugging Face)
+*.gguf
+
+# Local notes and test logs
+start.txt
+*.err
+*_err.txt
